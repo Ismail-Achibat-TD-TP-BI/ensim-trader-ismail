@@ -195,6 +195,20 @@
         "B": "real uptrend (trend_z=+2.94), already extended, sized down (z=+0.82)",
         "C": "real downtrend (trend_z=-2.94), already extended, sized down (z=-1.73)"
       }
+    },
+    {
+      "t": 392,
+      "timestamp": "2026-11-29T08:14:39Z",
+      "decision": {
+        "A": -0.336,
+        "B": 0.143,
+        "C": -0.224
+      },
+      "reason": {
+        "A": "real downtrend (trend_z=-0.33), good entry point (z=+1.69)",
+        "B": "real uptrend (trend_z=+2.94), already extended, sized down (z=+0.78)",
+        "C": "real downtrend (trend_z=-2.95), already extended, sized down (z=-1.60)"
+      }
     }
   ]
 }
