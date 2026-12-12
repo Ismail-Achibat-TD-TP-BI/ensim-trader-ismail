@@ -332,6 +332,14 @@
       "random_seller": 18005.8,
       "random_buyer": 17074.28,
       "random_trader": 16825.49
+    },
+    {
+      "t": 421,
+      "timestamp": "2026-12-12T10:14:16Z",
+      "me": 17883.08,
+      "random_seller": 18005.8,
+      "random_buyer": 17352.95,
+      "random_trader": 17068.66
     }
   ]
 }
