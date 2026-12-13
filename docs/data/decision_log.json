@@ -587,6 +587,20 @@
         "B": "real uptrend (trend_z=+3.00), good entry point (z=-1.84)",
         "C": "real downtrend (trend_z=-3.03), already extended, sized down (z=-0.52)"
       }
+    },
+    {
+      "t": 422,
+      "timestamp": "2026-12-13T02:09:32Z",
+      "decision": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": -0.492
+      },
+      "reason": {
+        "A": "flat/range-bound (trend_z=-0.30) -> trading the recent dip/rally only (z=-1.46)",
+        "B": "real uptrend (trend_z=+3.00), good entry point (z=-1.38)",
+        "C": "real downtrend (trend_z=-3.03), good entry point (z=-0.08)"
+      }
     }
   ]
 }
