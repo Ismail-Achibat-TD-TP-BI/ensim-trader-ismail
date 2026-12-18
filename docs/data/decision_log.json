@@ -755,6 +755,20 @@
         "B": "real uptrend (trend_z=+2.99), good entry point (z=-0.73)",
         "C": "real downtrend (trend_z=-3.05), already extended, sized down (z=-0.85)"
       }
+    },
+    {
+      "t": 434,
+      "timestamp": "2026-12-18T02:00:28Z",
+      "decision": {
+        "A": -0.177,
+        "B": 0.072,
+        "C": -0.325
+      },
+      "reason": {
+        "A": "real downtrend (trend_z=-0.35), good entry point (z=+0.71)",
+        "B": "real uptrend (trend_z=+2.99), good entry point (z=-0.83)",
+        "C": "real downtrend (trend_z=-3.05), already extended, sized down (z=-1.10)"
+      }
     }
   ]
 }
