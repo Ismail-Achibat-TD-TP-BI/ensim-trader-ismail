@@ -1203,6 +1203,20 @@
         "B": "real uptrend (trend_z=+3.03), already extended, sized down (z=+1.75)",
         "C": "real downtrend (trend_z=-3.12), already extended, sized down (z=-1.42)"
       }
+    },
+    {
+      "t": 468,
+      "timestamp": "2026-12-26T01:59:14Z",
+      "decision": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": -0.326
+      },
+      "reason": {
+        "A": "flat/range-bound (trend_z=-0.26) -> trading the recent dip/rally only (z=-1.78)",
+        "B": "real uptrend (trend_z=+3.04), already extended, sized down (z=+1.70)",
+        "C": "real downtrend (trend_z=-3.12), already extended, sized down (z=-0.94)"
+      }
     }
   ]
 }
